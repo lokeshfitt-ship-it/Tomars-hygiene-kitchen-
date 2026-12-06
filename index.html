@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tomars Hygiene Kitchen – Menu</title>
+<style>
+:root{--bg:#fffaf3;--card:#fff;--tx:#2a1a10;--mu:#7a6a5c;--ac:#d9480f;--ln:#eadfce;--gr:#1a8f3c;--hd:#8a2a06;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a120c;--card:#262018;--tx:#f5eadc;--mu:#b5a592;--ac:#ff8a4c;--ln:#3a3025;--gr:#4cd37a;--hd:#ffb98a}}
+:root[data-theme="dark"]{--bg:#1a120c;--card:#262018;--tx:#f5eadc;--mu:#b5a592;--ac:#ff8a4c;--ln:#3a3025;--gr:#4cd37a;--hd:#ffb98a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.35}
+header{padding:22px 16px 14px;text-align:center;background:linear-gradient(160deg,#d9480f,#8a2a06);color:#fff}
+header small{letter-spacing:.2em;font-weight:700;font-size:12px;background:#fff;color:#1a8f3c;padding:3px 10px;border-radius:99px}
+h1{margin:10px 0 4px;font-size:28px;font-family:Georgia,serif}
+header p{margin:2px 0;font-size:13px;opacity:.92}
+.tags{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.tags span{font-size:11px;background:rgba(255,255,255,.18);padding:3px 8px;border-radius:99px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--ln);padding:8px 10px 0}
+.bar input{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--ln);background:var(--card);color:var(--tx);font-size:15px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:8px 0 10px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{white-space:nowrap;text-decoration:none;color:var(--tx);border:1px solid var(--ln);background:var(--card);padding:6px 12px;border-radius:99px;font-size:13px}
+.tabs a.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+main{padding:6px 12px 110px;max-width:720px;margin:auto}
+h2{font-family:Georgia,serif;color:var(--hd);margin:22px 4px 8px;font-size:21px}
+.item{display:flex;gap:12px;background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:10px;margin-bottom:8px}
+.th{flex:0 0 58px;height:58px;border-radius:12px;background:linear-gradient(135deg,#ffe3c2,#ffb98a);display:flex;align-items:center;justify-content:center;font-size:30px}
+.bd{flex:1;min-width:0}
+.nm{display:flex;align-items:center;gap:6px;font-weight:600;font-size:15px}
+.v{width:12px;height:12px;border:1.5px solid var(--gr);border-radius:2px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.v::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--gr)}
+.ds{font-size:12px;color:var(--mu);margin-top:2px}
+.pr{display:flex;gap:10px;margin-top:5px;flex-wrap:wrap}
+.pr b{font-size:15px;color:var(--ac)}.pr i{font-style:normal;font-size:11px;color:var(--mu);margin-right:3px}
+.note{background:var(--card);border:1px dashed var(--ac);border-radius:14px;padding:12px;margin:18px 0;font-size:13px;text-align:center}
+.empty{text-align:center;color:var(--mu);padding:30px}
+.fab{position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;background:var(--bg);border-top:1px solid var(--ln);z-index:6}
+.fab a,.fab button{flex:1;text-align:center;text-decoration:none;padding:12px 6px;border-radius:12px;font-weight:700;font-size:14px;border:0;background:var(--ac);color:#fff;cursor:pointer}
+.fab button{background:var(--card);color:var(--tx);border:1px solid var(--ln)}
+#qr{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9;align-items:center;justify-content:center}
+#qr div{background:#fff;color:#222;padding:20px;border-radius:16px;text-align:center}
+#qr button{margin-top:12px;padding:8px 18px;border:0;border-radius:10px;background:#d9480f;color:#fff;font-weight:700}
+footer{text-align:center;color:var(--mu);font-size:12px;padding:0 16px 20px}
+main{padding-bottom:170px}
+.ad{border:1px solid var(--ac);background:transparent;color:var(--tx);border-radius:10px;padding:5px 10px;display:flex;flex-direction:column;align-items:center;cursor:pointer;font:inherit;min-width:68px}
+.ad em{font-style:normal;font-size:11px;font-weight:700;color:var(--ac)}
+.ad.in{background:var(--ac)}.ad.in em,.ad.in b,.ad.in i{color:#fff}
+#cb{display:none;position:fixed;left:12px;right:12px;bottom:calc(68px + env(safe-area-inset-bottom,0px));z-index:7;background:var(--gr);color:#fff;border:0;border-radius:14px;padding:13px 16px;font-weight:700;font-size:15px;justify-content:space-between;cursor:pointer}
+#sh{display:none;position:fixed;inset:0;z-index:10;background:rgba(0,0,0,.55);align-items:flex-end}
+#sh .sx{background:var(--bg);width:100%;max-height:92%;overflow:auto;border-radius:20px 20px 0 0;padding:16px 16px calc(20px + env(safe-area-inset-bottom,0px));max-width:720px;margin:auto}
+.ln{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--ln);font-size:14px}
+.ln span{flex:1}.ln small{color:var(--mu)}
+.ln button{width:30px;height:30px;border-radius:50%;border:1px solid var(--ac);background:var(--card);color:var(--ac);font-size:16px;font-weight:700}
+.tot{display:flex;justify-content:space-between;font-weight:800;font-size:17px;padding:10px 0}
+.f input,.f select,.f textarea{width:100%;margin-top:8px;padding:10px;border-radius:10px;border:1px solid var(--ln);background:var(--card);color:var(--tx);font:inherit}
+#er{color:#d92d20;font-size:13px;min-height:18px;margin-top:6px}
+#wa{width:100%;padding:14px;border:0;border-radius:12px;background:#25d366;color:#fff;font-weight:800;font-size:15px}
+#sc{width:100%;margin-top:8px;padding:10px;border:0;background:transparent;color:var(--mu);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<small>100% PURE VEG</small>
+<h1>Tomars Hygiene Kitchen</h1>
+<p>Branch-1: Near Om Sweet, Shaheed Nagar, Agra</p>
+<p>Branch-2: Near Indian Bank, Agra Road, Shamshabad</p>
+<div class="tags"><span>❄️ Fully AC</span><span>🛋️ Sofa Seating</span><span>📺 Live Sports</span><span>🛵 Free Home Delivery</span></div>
+</header>
+<div class="bar"><input id="q" type="search" placeholder="Search dishes… (paneer, thali, naan)"><nav class="tabs" id="tabs"></nav></div>
+<main id="m"></main>
+<footer>Delivery 11:00 AM – 11:00 PM · Orders below ₹350 not delivered<br>Ring Ceremony &amp; Birthday Party facility available</footer>
+<div class="fab"><a href="tel:+919762623315">📞 Call 1</a><a href="tel:+917455011791">📞 Call 2</a><button id="qb">QR Code</button></div>
+<button id="cb"><span id="cn"></span><span>View order ›</span></button>
+<div id="sh"><div class="sx"><h2 style="margin-top:0">🛒 Your Order</h2><div id="ls"></div><div class="tot"><span>Total</span><span id="tt"></span></div>
+<div class="f"><select id="ty"><option>Home Delivery</option><option>Dine-in</option><option>Pickup</option></select><input id="nm2" inputmode="numeric" placeholder="Table number" style="display:none"><input id="ph" type="tel" placeholder="Phone number"><textarea id="adr" rows="2" placeholder="Full delivery address"></textarea><input id="nt" placeholder="Note (e.g. less spicy)"></div>
+<div id="er"></div><button id="wa">Send Order on WhatsApp</button><button id="sc">Close</button></div></div>
+<div id="qr"><div><div id="qc"></div><p>Scan to open menu</p><button id="qx">Close</button></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const H=["Half","Full"];
+const OWNER="919762623315"; /* owner WhatsApp number with country code */
+const cart={};
+const D=[
+["Thali","🍛",[
+["Sada Thali",[120],"Mix Veg, Dal Tadka, Sada Chawal, Raita, 2 Butter Roti, Salad, Chutney"],
+["Premium Thali",[130],"Paneer Butter Masala, Dal Tadka, Sada Chawal, Raita, 2 Butter Roti, Salad, Chutney"],
+["Aloo Palak Thali",[130],"Aloo Palak, Dal Tadka, Sada Chawal, Raita, 2 Butter Roti, Salad, Chutney"],
+["Kadai Paneer Thali",[140],"Kadai Paneer, Dal Tadka, Sada Chawal, Raita, 2 Butter Roti, Salad, Chutney"],
+["Special Thali",[160],"Paneer Butter Masala, Dal Makhani, Veg Biryani, Raita, 2 Butter Roti, Salad, Chutney"],
+["Paneer Bhurji Thali",[170],"Paneer Bhurji, Dal Tadka, Sada Chawal, Raita, 2 Butter Roti, Salad, Chutney"],
+["Soya Chaap Thali",[170],"Soya Chaap Masala, Dal Makhani, Veg Biryani, Raita, 2 Butter Roti, Salad, Chutney"],
+["Palak Paneer Thali",[170],"Palak Paneer, Dal Makhani, Veg Biryani, Raita, 2 Butter Roti, Salad, Chutney"],
+["Mushroom Masala Thali",[190],"Mushroom Masala, Dal Makhani, Veg Biryani, Raita, 2 Butter Roti, Salad, Chutney"],
+["Malai Kofta Thali",[200],"Malai Kofta, Dal Makhani, Veg Biryani, Raita, 2 Butter Roti, Salad, Chutney"],
+["Deluxe Thali",[270],"Paneer Butter Masala, Dal Makhani, Mix Veg, Veg Biryani, Raita, 2 Lachha Paratha, 1 Gulab Jamun, Salad, Chutney"],
+["Punjabi Thali",[330],"Malai Kofta, Dal Makhani, Chana Masala, Veg Biryani, Raita, 1 Missi Roti, 1 Stuffed Naan, 1 Gulab Jamun, Salad, Chutney"]]],
+["Combo","🥘",[
+["Dal Chawal",[90]],["Chole Chawal",[90]],["Rajma Chawal",[100]],["Dal Makhani Chawal",[120]],["Onion Kulch & Chana Masala",[120]]]],
+["Main Course","🍲",[
+["Malai Kofta",[170,270]],["Soya Chaap Masala",[130,220]],["Paneer Bhurji",[150,240]],["Palak Paneer",[140,230]],
+["Kadai Paneer",[130,220]],["Shahi Paneer",[140,230]],["Paneer Butter Masala",[140,230]],["Paneer Tikka Masala",[230,320]],
+["Dal Makhani",[130,220]],["Dal Tadka",[90,160]],["Chana Masala",[120,200]],["Rajma",[100,170]],["Chole",[90,160]],
+["Mix Veg",[120,200]],["Masaledar Aloo",[120,200]],["Aloo Palak",[130,220]],["Aloo Jeera",[180]],["Dum Aloo",[200]],
+["Matar Paneer",[200]],["Chilli Paneer Gravy",[210]],["Matar Mushroom",[220]],["Mushroom Masala",[230]],["Manchurian Gravy",[190]],["Dal Mumtaj",[230]]]],
+["Starters","🍢",[
+["Spicy Aloo Fry",[150]],["Chat-Pate Tandoori Aloo",[170]],["Manchurian Dry",[180]],["Chilli Paneer Dry",[210]],["Chilli Mushroom Dry",[230]],["Achari Paneer Tikka",[230]]]],
+["Chole Bhature","🫓",[
+["Chole Bhature (2 pc)",[70]],["Chole Bhature (1 pc)",[50]],["Extra Bhatura",[20]],["Extra Chole",[20]],["Extra Aloo Masala",[20]]]],
+["Dosa","🥞",[["Plain Dosa",[70]],["Masala Dosa",[90]],["Paneer Masala Dosa",[110]]]],
+["Chowmein","🍜",[["Chowmein",[50,90]]]],
+["Roti / Naan / Paratha","🫓",[
+["Tandoori Roti / Butter Roti",[10,15],"",["Plain","Butter"]],["Lachha Paratha",[45]],["Missi Roti",[45]],["Butter Naan",[50]],["Plain Naan",[45]],
+["Mirchi Paratha",[50]],["Ajwain Paratha",[50]],["Garlic Naan",[65]],["Stuffed Onion Kulcha",[60]],["Stuffed Naan",[70]]]],
+["Rice","🍚",[["Plain Rice",[50,90]],["Veg Biryani",[90,150]],["Jeera Rice",[110]],["Matar Pulao",[120]]]],
+["Raita & Salad","🥗",[
+["Plain Dahee",[65]],["Plain Raita",[80]],["Aloo Raita",[80]],["Mix Veg Raita",[95]],["Boondi Raita",[95]],["Green Salad",[80]],["Kuchumber Salad",[80]]]],
+["Dessert","🍮",[["Gulab Jamun (2 pc)",[50]]]]
+];
+const m=document.getElementById('m'),tabs=document.getElementById('tabs'),q=document.getElementById('q');
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function render(f){
+ f=(f||'').toLowerCase().trim();let h='',any=false;
+ D.forEach(([c,e,items],i)=>{
+  const list=items.filter(x=>!f||(x[0]+' '+(x[2]||'')+' '+c).toLowerCase().includes(f));
+  if(!list.length)return;any=true;
+  h+=`<h2 id="c${i}">${e} ${esc(c)}</h2>`;
+  list.forEach(([n,p,d,l])=>{
+   const lb=l||(p.length>1?H:[""]);
+   h+=`<div class="item"><div class="th">${e}</div><div class="bd"><div class="nm"><span class="v"></span>${esc(n)}</div>${d?`<div class="ds">${esc(d)}</div>`:''}<div class="pr">${p.map((x,k)=>{const key=n+'|'+(lb[k]||''),c=cart[key];return `<button class="ad${c?' in':''}" data-k="${esc(key)}" data-n="${esc(n)}" data-l="${lb[k]||''}" data-p="${x}">${lb[k]?`<i>${lb[k]}</i>`:''}<b>₹${x}</b><em>${c?c.q+' added':'+ ADD'}</em></button>`}).join('')}</div></div></div>`;
+  });
+  if(c==="Dessert")h+=`<div class="note">🛵 Free Home Delivery · 11:00 AM – 11:00 PM<br>Minimum order ₹350</div>`;
+ });
+ m.innerHTML=any?h:'<div class="empty">No dishes found 🙁</div>';
+}
+tabs.innerHTML=D.map(([c,e],i)=>`<a href="#c${i}">${e} ${esc(c)}</a>`).join('');
+tabs.onclick=e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();q.value='';render();
+ document.getElementById(a.getAttribute('href').slice(1)).scrollIntoView({behavior:'smooth'});
+ tabs.querySelectorAll('a').forEach(x=>x.classList.toggle('on',x===a));};
+q.oninput=()=>render(q.value);
+const $=id=>document.getElementById(id);
+function tot(){let c=0,s=0;for(const k in cart){c+=cart[k].q;s+=cart[k].q*cart[k].p}return[c,s]}
+function bar(){const[c,s]=tot();$('cb').style.display=c?'flex':'none';$('cn').textContent='🛒 '+c+' item'+(c>1?'s':'')+' · ₹'+s}
+function lines(){let h='';for(const k in cart){const c=cart[k];h+=`<div class="ln"><span>${esc(c.n)}${c.l?' ('+c.l+')':''}<br><small>₹${c.p} × ${c.q} = ₹${c.p*c.q}</small></span><button data-d="${esc(k)}" data-v="-1">−</button><b>${c.q}</b><button data-d="${esc(k)}" data-v="1">+</button></div>`}$('ls').innerHTML=h;$('tt').textContent='₹'+tot()[1]}
+m.addEventListener('click',e=>{const b=e.target.closest('.ad');if(!b)return;const k=b.dataset.k,c=cart[k]||(cart[k]={n:b.dataset.n,l:b.dataset.l,p:+b.dataset.p,q:0});c.q++;b.classList.add('in');b.querySelector('em').textContent=c.q+' added';bar()});
+$('ls').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.d;cart[k].q+=+b.dataset.v;if(cart[k].q<=0)delete cart[k];if(!tot()[0])$('sh').style.display='none';lines();bar();render(q.value)});
+$('cb').onclick=()=>{lines();$('er').textContent='';$('sh').style.display='flex'};
+$('sc').onclick=()=>$('sh').style.display='none';
+function ty(){const t=$('ty').value;$('nm2').style.display=t==='Dine-in'?'block':'none';$('adr').style.display=t==='Home Delivery'?'block':'none'}
+$('ty').onchange=ty;ty();
+$('sh').addEventListener('click',e=>{if(e.target===$('sh'))$('sh').style.display='none'});
+$('wa').onclick=()=>{const[c,s]=tot(),t=$('ty').value,n=$('nm2').value.trim(),p=$('ph').value.trim(),a=$('adr').value.trim(),nt=$('nt').value.trim(),er=$('er');
+ if(t==='Dine-in'){if(!n){er.textContent='Please enter your table number.';return}}else if(p.replace(/\D/g,'').length<10){er.textContent='Please enter a 10-digit phone number.';return}
+ if(t==='Home Delivery'){if(!a){er.textContent='Please enter your delivery address.';return}if(s<350){er.textContent='Home delivery needs a minimum order of ₹350.';return}}
+ let msg='*New Order – Tomars Hygiene Kitchen*\n\n',i=1;for(const k in cart){const x=cart[k];msg+=(i++)+'. '+x.n+(x.l?' ('+x.l+')':'')+' x'+x.q+' = ₹'+x.p*x.q+'\n'}
+ msg+='\n*Total: ₹'+s+'*\nType: '+t+'\n'+(n?'Table: '+n+'\n':'')+(p?'Phone: '+p+'\n':'')+(a?'Address: '+a+'\n':'')+(nt?'Note: '+nt:'');
+ er.textContent='';const A=document.createElement('a');A.href='https://wa.me/'+OWNER+'?text='+encodeURIComponent(msg);A.target='_blank';A.rel='noopener';document.body.appendChild(A);A.click();A.remove()};
+render();
+document.getElementById('qb').onclick=()=>{
+ const b=document.getElementById('qc');b.innerHTML='';
+ try{new QRCode(b,{text:location.href.split('#')[0],width:200,height:200});}catch(e){b.textContent='QR unavailable'}
+ document.getElementById('qr').style.display='flex';};
+document.getElementById('qx').onclick=()=>document.getElementById('qr').style.display='none';
+</script>
+</body>
+</html>
